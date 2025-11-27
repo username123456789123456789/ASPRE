@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Сайт группы Pre-Intermediate</title>
+  <script type="text/javascript" nonce="fbbf36a1e1aa40dc82c904c4187" src="//local.adguard.org?ts=1764194324431&amp;type=content-script&amp;dmn=neocities.org&amp;url=https%3A%2F%2Fneocities.org%2Fsite_files%2Fdownload%2Findex.html%3F_%3D1764228314360&amp;app=com.android.chrome&amp;css=3&amp;js=1&amp;rel=1&amp;rji=1&amp;sbe=0"></script><script type="text/javascript" nonce="b004f5ad6df24ac8a3f257ad4be" src="//local.adguard.org?ts=1764102866439&amp;type=content-script&amp;dmn=neocities.org&amp;url=https%3A%2F%2Fneocities.org%2Fsite_files%2Fdownload%2Findex.html%3F_%3D1764139098247&amp;app=com.android.chrome&amp;css=3&amp;js=1&amp;rel=1&amp;rji=1&amp;sbe=0"></script><script type="text/javascript" nonce="e9ecdb043d3645e6bad3a5aefe3" src="//local.adguard.org?ts=1763636551151&amp;type=content-script&amp;dmn=neocities.org&amp;url=https%3A%2F%2Fneocities.org%2Fsite_files%2Fdownload%2Findex.html%3F_%3D1763638034081&amp;app=msedge.exe&amp;css=3&amp;js=1&amp;rel=1&amp;rji=1&amp;sbe=1"></script><script type="text/javascript" nonce="e9ecdb043d3645e6bad3a5aefe3" src="//local.adguard.org?ts=1763636551151&amp;name=AdGuard%20Extra&amp;name=AdGuard%20Popup%20Blocker&amp;type=user-script"></script><script type="text/javascript" nonce="e9ecdb043d3645e6bad3a5aefe3" src="//local.adguard.org?ts=1763605060602&amp;type=content-script&amp;dmn=neocities.org&amp;url=https%3A%2F%2Fneocities.org%2Fsite_files%2Fdownload%2Findex.html%3F_%3D1763606239122&amp;app=msedge.exe&amp;css=3&amp;js=1&amp;rel=1&amp;rji=1&amp;sbe=1"></script><script type="text/javascript" nonce="e9ecdb043d3645e6bad3a5aefe3" src="//local.adguard.org?ts=1763605060602&amp;name=AdGuard%20Extra&amp;name=AdGuard%20Popup%20Blocker&amp;type=user-script"></script><script type="text/javascript" nonce="e9ecdb043d3645e6bad3a5aefe3" src="//local.adguard.org?ts=1763605060602&amp;type=content-script&amp;dmn=neocities.org&amp;url=https%3A%2F%2Fneocities.org%2Fsite_files%2Fdownload%2Findex.html%3F_%3D1763605273392&amp;app=msedge.exe&amp;css=3&amp;js=1&amp;rel=1&amp;rji=1&amp;sbe=1"></script><script type="text/javascript" nonce="e9ecdb043d3645e6bad3a5aefe3" src="//local.adguard.org?ts=1763605060602&amp;name=AdGuard%20Extra&amp;name=AdGuard%20Popup%20Blocker&amp;type=user-script"></script><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* Light theme */
+      --bg-primary: #f8fafc;
+      --bg-secondary: white;
+      --text-primary: #1e293b;
+      --text-secondary: #64748b;
+      --border-color: #e2e8f0;
+      --shadow-light: 0 1px 3px rgba(0, 0, 0, 0.1);
+      --shadow-hover: 0 4px 6px rgba(59, 130, 246, 0.1);
+      --btn-primary: #3b82f6;
+      --btn-primary-hover: #2563eb;
+      --btn-secondary-bg: white;
+      --btn-secondary-border: #e2e8f0;
+      --btn-secondary-hover-bg: #f8fafc;
+      --btn-secondary-hover-border: #3b82f6;
+      --table-border: #eee;
+      --hover-bg: #f8fafc;
+      --modal-bg: white;
+      --close-bg: #f1f5f9;
+      --image-bg: #f9f9f9;
+      --status-passed: #10b981;
+      --status-failed: #ef4444;
+    }
+
+    [data-theme="dark"] {
+      /* Dark theme */
+      --bg-primary: #0f172a;
+      --bg-secondary: #1e293b;
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --border-color: #334155;
+      --shadow-light: 0 1px 3px rgba(0, 0, 0, 0.2);
+      --shadow-hover: 0 4px 6px rgba(59, 130, 246, 0.2);
+      --btn-primary: #3b82f6;
+      --btn-primary-hover: #2563eb;
+      --btn-secondary-bg: #334155;
+      --btn-secondary-border: #475569;
+      --btn-secondary-hover-bg: #475569;
+      --btn-secondary-hover-border: #3b82f6;
+      --table-border: #334155;
+      --hover-bg: #334155;
+      --modal-bg: #1e293b;
+      --close-bg: #334155;
+      --image-bg: #334155;
+      --status-passed: #34d399;
+      --status-failed: #f87171;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg-primary);
+      min-height: 100vh;
+      padding: 20px;
+      padding-bottom: 120px;
+      color: var(--text-primary);
+      line-height: 1.6;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .header {
+      background: var(--bg-secondary);
+      border-radius: 12px;
+      padding: 40px 30px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-light);
+      text-align: center;
+      border: 1px solid var(--border-color);
+      transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    }
+
+    .header h1 {
+      color: var(--text-primary);
+      font-size: 2rem;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    .header p {
+      color: var(--text-secondary);
+      font-size: 1rem;
+    }
+
+    .action-buttons {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+
+    .theme-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 20px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      text-decoration: none;
+      color: var(--text-primary);
+      background: var(--btn-secondary-bg);
+      border: 1px solid var(--btn-secondary-border);
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .theme-toggle:hover {
+      background: var(--btn-secondary-hover-bg);
+      border-color: var(--btn-secondary-hover-border);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 20px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      text-decoration: none;
+      color: white;
+      background: var(--btn-primary);
+      border-radius: 8px;
+      border: none;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: var(--btn-primary-hover);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn.secondary {
+      background: var(--btn-secondary-bg);
+      color: var(--btn-primary);
+      border: 1px solid var(--btn-secondary-border);
+    }
+
+    .btn.secondary:hover {
+      background: var(--btn-secondary-hover-bg);
+      border-color: var(--btn-secondary-hover-border);
+    }
+
+    .btn:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .card {
+      background: var(--bg-secondary);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-light);
+      border: 1px solid var(--border-color);
+      transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    }
+
+    .card h2 {
+      color: var(--text-primary);
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .table-container {
+      overflow-x: auto;
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--bg-secondary);
+      transition: background-color 0.3s ease;
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: center;
+      border-bottom: 1px solid var(--table-border);
+      color: var(--text-primary);
+    }
+
+    th {
+      background: var(--btn-primary);
+      color: white;
+      font-weight: 500;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      font-size: 0.875rem;
+    }
+
+    tbody tr {
+      transition: background 0.15s ease;
+    }
+
+    tbody tr:hover {
+      background: var(--hover-bg);
+    }
+
+    .status-passed {
+      color: var(--status-passed);
+      font-weight: 600;
+    }
+
+    .status-failed {
+      color: var(--status-failed);
+      font-weight: 600;
+    }
+
+    .schedule-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .schedule-card {
+      background: var(--bg-secondary);
+      border-radius: 12px;
+      padding: 24px;
+      text-align: center;
+      box-shadow: var(--shadow-light);
+      transition: all 0.2s ease;
+      border: 1px solid var(--border-color);
+      transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    }
+
+    .schedule-card:hover {
+      border-color: var(--btn-primary);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .schedule-card h3 {
+      color: var(--text-primary);
+      font-size: 1.125rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .schedule-card .days {
+      color: var(--text-secondary);
+      font-size: 0.875rem;
+      line-height: 1.8;
+    }
+
+    .homework-buttons {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.7);
+      justify-content: center;
+      align-items: center;
+      animation: fadeIn 0.3s ease;
+    }
+
+    .modal-content {
+      background: var(--modal-bg);
+      padding: 32px;
+      border-radius: 12px;
+      width: 90%;
+      max-width: 600px;
+      text-align: center;
+      position: relative;
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+      transform: scale(0.95);
+      animation: scaleUp 0.2s ease forwards;
+      color: var(--text-primary);
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .close {
+      position: absolute;
+      top: 12px;
+      right: 16px;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--text-secondary);
+      transition: color 0.2s ease;
+      width: 32px;
+      height: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 6px;
+    }
+
+    .close:hover {
+      background: var(--close-bg);
+      color: var(--text-primary);
+    }
+
+    .modal h2 {
+      color: var(--text-primary);
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .modal p {
+      color: var(--text-secondary);
+      font-size: 0.875rem;
+      margin-bottom: 16px;
+    }
+
+    .modal-image {
+      max-width: 100%;
+      max-height: 400px;
+      border-radius: 8px;
+      margin: 16px 0;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      border: 1px solid var(--border-color);
+      object-fit: contain;
+      background: var(--image-bg);
+      cursor: pointer;
+      transition: opacity 0.2s ease;
+    }
+
+    .modal-image:hover {
+      opacity: 0.8;
+    }
+
+    .image-counter {
+      color: var(--text-secondary);
+      font-weight: 500;
+      font-size: 0.875rem;
+      margin: 8px 0;
+    }
+
+    .nav-buttons {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    .pron-btn {
+    width: 46px; height: 46px;
+    background: #4a6cf7;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all .2s;
+  }
+  .pron-btn:hover { background: #5a7cff; transform: scale(1.12); }
+  @media (max-width: 768px) { .pron-btn { width: 40px; height: 40px; font-size: 18px; } }
+
+    .download-btn {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 20px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      background: var(--btn-primary);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+      transition: all 0.2s ease;
+    }
+
+    .download-btn:hover {
+      background: var(--btn-primary-hover);
+      box-shadow: var(--shadow-hover);
+    }
+
+    /* Full-screen image modal */
+    .fullscreen-modal {
+      display: none;
+      position: fixed;
+      z-index: 2000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.9);
+      justify-content: center;
+      align-items: center;
+      animation: fadeIn 0.3s ease;
+    }
+
+    .fullscreen-content {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .fullscreen-image {
+      max-width: 95%;
+      max-height: 95%;
+      object-fit: contain;
+      border-radius: 8px;
+    }
+
+    .fullscreen-close {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      font-size: 2rem;
+      cursor: pointer;
+      color: white;
+      background: rgba(0, 0, 0, 0.5);
+      width: 50px;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      transition: all 0.2s ease;
+    }
+
+    .fullscreen-close:hover {
+      background: rgba(0, 0, 0, 0.8);
+      transform: scale(1.1);
+    }
+
+    .loading {
+      display: inline-block;
+      width: 16px;
+      height: 16px;
+      border: 2px solid #fff;
+      border-radius: 50%;
+      border-top-color: transparent;
+      animation: spin 0.8s linear infinite;
+      margin-left: 8px;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    footer {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      padding: 16px;
+      background: var(--bg-secondary);
+      color: var(--text-secondary);
+      text-align: center;
+      box-shadow: 0 -1px 3px rgba(0, 0, 0, 0.1);
+      border-top: 1px solid var(--border-color);
+      font-size: 0.875rem;
+      transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+      from { background-color: rgba(0,0,0,0); }
+      to { background-color: rgba(0,0,0,0.9); }
+    }
+
+    @keyframes scaleUp {
+      from { transform: scale(0.95); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    @media (max-width: 768px) {
+      body { padding: 12px; padding-bottom: 100px; }
+      .header { padding: 24px 16px; margin-bottom: 16px; }
+      .header h1 { font-size: 1.25rem; }
+      .header p { font-size: 0.875rem; }
+      .action-buttons { gap: 8px; margin-bottom: 16px; }
+      .btn, .theme-toggle { padding: 8px 16px; font-size: 0.75rem; }
+      .card { padding: 16px; margin-bottom: 16px; }
+      .card h2 { font-size: 1.125rem; margin-bottom: 12px; }
+      table { font-size: 0.75rem; }
+      th, td { padding: 6px 4px; font-size: 0.625rem; white-space: nowrap; }
+      th { font-size: 0.75rem; }
+      .schedule-grid { grid-template-columns: 1fr; gap: 12px; }
+      .schedule-card { padding: 16px; }
+      .homework-buttons { flex-direction: column; gap: 8px; }
+      .homework-buttons .btn { width: 100%; }
+      .modal-content { width: 95%; padding: 20px; }
+      .modal h2 { font-size: 1.125rem; }
+      .modal p { font-size: 0.75rem; }
+      .modal-image { max-height: 250px; }
+      .nav-buttons { flex-direction: column; gap: 8px; }
+      .nav-buttons .btn { width: 100%; }
+      .download-btn { padding: 8px 16px; font-size: 0.75rem; }
+      footer { padding: 12px; }
+      footer p { font-size: 0.75rem; line-height: 1.4; }
+      .fullscreen-content { padding: 10px; }
+      .fullscreen-image { max-width: 100%; max-height: 100%; }
+      .fullscreen-close { top: 10px; right: 10px; width: 40px; height: 40px; font-size: 1.5rem; }
+    }
+
+    @media (max-width: 480px) {
+      .header h1 { font-size: 1.125rem; }
+      .header p { font-size: 0.75rem; }
+      th, td { padding: 4px 2px; font-size: 0.5625rem; }
+      th { font-size: 0.625rem; }
+      .card h2 { font-size: 1rem; }
+      .modal-content { padding: 16px; }
+      .modal-image { max-height: 200px; }
+      .fullscreen-close { top: 5px; right: 5px; width: 35px; height: 35px; font-size: 1.25rem; }
+    }
+  </style>
+</head>
+<body data-theme="light">
+
+<div class="container">
+  <div class="header">
+    <h1>🎓 Pre-Intermediate English Group</h1>
+    <p>Добро пожаловать на страницу нашей группы!</p>
+  </div>
+
+  <div class="action-buttons">
+    <a class="btn" href="https://t.me/+Uu9OfkZWo-01ZTJi" target="_blank" rel="noopener noreferrer" aria-label="Открыть группу в Telegram">
+      <span>📱</span> Группа Telegram
+    </a>
+    <button class="btn secondary" id="downloadPdf" aria-label="Скачать результаты в PDF">
+      <span>📄</span> Скачать результаты PDF
+      <span id="loadingIcon" class="loading" style="display: none;"></span>
+    </button>
+    <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+      <span id="themeIcon">🌙</span> Темная тема
+    </button>
+  </div>
+
+  <div class="card">
+    <h2>📊 Результаты экзамена</h2>
+    <div class="table-container">
+      <table id="resultsTable" aria-label="Результаты экзамена">
+        <thead>
+          <tr>
+            <th>№</th>
+            <th>Name</th>
+            <th>Level</th>
+            <th>Time</th>
+            <th>Speaking teacher</th>
+            <th>Grammar teacher</th>
+            <th>Class</th>
+            <th>Grammar</th>
+            <th>Reading</th>
+            <th>Talk</th>
+            <th>Essay</th>
+            <th>Final</th>
+            <th>Result</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Gayratzoda Abubakr</td><td>Elem</td><td>13:40</td><td>MR.Aziz</td><td>MS.Humairo</td><td>6</td><td>73</td><td>7</td><td>20</td><td>8</td><td>108</td><td class="status-passed">Passed</td></tr>
+          <tr><td>2</td><td>Kayumov Muhammadjon</td><td>Elem</td><td>13:40</td><td>MR.Aziz</td><td>MS.Humairo</td><td>6</td><td>74</td><td>10</td><td>15</td><td>12</td><td>119</td><td class="status-passed">Passed</td></tr>
+          <tr><td>3</td><td>Sherov Vafo</td><td>Elem</td><td>13:40</td><td>MR.Aziz</td><td>MS.Humairo</td><td>6</td><td>74</td><td>10</td><td>15</td><td>12</td><td>111</td><td class="status-passed">Passed</td></tr>
+          <tr><td>4</td><td>Salimova Ganjina</td><td>Elem</td><td>13:40</td><td>MR.Aziz</td><td>MS.Humairo</td><td>6</td><td>70</td><td>10</td><td>22</td><td>9</td><td>111</td><td class="status-passed">Passed</td></tr>
+          <tr><td>5</td><td>Muhamadieva Farahnoz</td><td>Elem</td><td>13:40</td><td>MR.Aziz</td><td>MS.Humairo</td><td>6</td><td>74</td><td>6</td><td>15</td><td>9</td><td>104</td><td class="status-passed">Passed</td></tr>
+          <tr><td>6</td><td>Toshpulotov Ismoil</td><td>Elem</td><td>13:40</td><td>MR.Aziz</td><td>MS.Humairo</td><td>6</td><td>84</td><td>10</td><td>17</td><td>15</td><td>126</td><td class="status-passed">Passed</td></tr>
+          <tr><td>7</td><td>Yousupov Yousuf</td><td>Elem</td><td>13:40</td><td>MR.Aziz</td><td>MS.Humairo</td><td>6</td><td>76</td><td>12</td><td>17</td><td>14</td><td>119</td><td class="status-passed">Passed</td></tr>
+          <tr><td>8</td><td>Sharipov Rustam</td><td>Elem</td><td>13:40</td><td>MR.Aziz</td><td>MS.Humairo</td><td>6</td><td>48</td><td>10</td><td>0</td><td>4</td><td>62</td><td class="status-failed">Failed</td></tr>
+          <tr><td>9</td><td>Asropov Yousuf</td><td>Elem</td><td>13:40</td><td>MR.Aziz</td><td>MS.Humairo</td><td>6</td><td>83</td><td>6</td><td>23</td><td>7</td><td>119</td><td class="status-passed">Passed</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>📅 Расписание занятий</h2>
+    <div class="schedule-grid">
+      <div class="schedule-card">
+        <h3>🗣️ Speaking</h3>
+        <div class="days">
+          Monday<br>
+          Wednesday<br>
+          Friday
+        </div>
+      </div>
+      <div class="schedule-card">
+        <h3>📚 Grammar</h3>
+        <div class="days">
+          Tuesday<br>
+          Thursday
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>📝 Домашнее задание</h2>
+    <div class="homework-buttons">
+      <button class="btn" onclick="openModal('Speaking')" aria-label="Открыть Speaking Homework">
+        <span>🎤</span> Speaking Homework
+      </button>
+      <button class="btn secondary" onclick="openModal('Grammar')" aria-label="Открыть Grammar Homework">
+        <span>📖</span> Grammar Homework
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Основное модальное окно для домашки -->
+<div id="homeworkModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()" tabindex="0" role="button" aria-label="Закрыть модальное окно">&times;</span>
+    <h2 id="modalTitle"></h2>
+    <p id="modalContent"></p>
+    <div class="image-counter" id="imageCounter"></div>
+    <img id="modalImage" src="" alt="Изображение домашнего задания" class="modal-image" onclick="openFullscreenImage()" />
+    <div class="nav-buttons" id="navButtons"></div>
+    <br>
+    <a id="downloadBtn" class="download-btn" href="" download aria-label="Скачать изображение">
+      <span>⬇️</span> Скачать изображение
+    </a>
+  </div>
+</div>
+
+<!-- Полноэкранное модальное окно для изображения -->
+<div id="fullscreenModal" class="fullscreen-modal" role="dialog" aria-modal="true">
+  <div class="fullscreen-content">
+    <span class="fullscreen-close" onclick="closeFullscreen()" tabindex="0" role="button" aria-label="Закрыть полноэкранное изображение">&times;</span>
+    <img id="fullscreenImage" src="" alt="Полноэкранное изображение" class="fullscreen-image" />
+  </div>
+</div>
+  <div class="card">
+  <h2>Irregular Verbs (V1 → V2 → V3) <small style="font-weight:400; color:var(--text-secondary);">(нажми 🔊 — услышишь все три формы подряд)</small></h2>
+  <div class="table-container">
+    <table id="verbsTable">
+      <thead>
+        <tr>
+          <th>V1</th>
+          <th>V2</th>
+          <th>V3</th>
+          <th>Перевод</th>
+          <th style="width:60px;"></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>abide</td><td>abode / abided</td><td>abode / abided</td><td>придерживаться, терпеть</td><td><button class="pron-btn" onclick="playVerb(['abide','abided','abode'])">🔊</button></td></tr>
+        <tr><td>arise</td><td>arose</td><td>arisen</td><td>возникать, подниматься</td><td><button class="pron-btn" onclick="playVerb(['arise','arose','arisen'])">🔊</button></td></tr>
+        <tr><td>awake</td><td>awoke</td><td>awoken</td><td>просыпаться, будить</td><td><button class="pron-btn" onclick="playVerb(['awake','awoke','awoken'])">🔊</button></td></tr>
+        <tr><td>be</td><td>was / were</td><td>been</td><td>быть</td><td><button class="pron-btn" onclick="playVerb(['be','was','were','been'])">🔊</button></td></tr>
+        <tr><td>bear</td><td>bore</td><td>born / borne</td><td>носить, рождать</td><td><button class="pron-btn" onclick="playVerb(['bear','bore','born','borne'])">🔊</button></td></tr>
+        <tr><td>beat</td><td>beat</td><td>beaten</td><td>бить</td><td><button class="pron-btn" onclick="playVerb(['beat','beat','beaten'])">🔊</button></td></tr>
+        <tr><td>become</td><td>became</td><td>become</td><td>становиться</td><td><button class="pron-btn" onclick="playVerb(['become','became','become'])">🔊</button></td></tr>
+        <tr><td>befall</td><td>befell</td><td>befallen</td><td>случаться (неприятное)</td><td><button class="pron-btn" onclick="playVerb(['befall','befell','befallen'])">🔊</button></td></tr>
+        <tr><td>beget</td><td>begot</td><td>begotten</td><td>порождать</td><td><button class="pron-btn" onclick="playVerb(['beget','begot','begotten'])">🔊</button></td></tr>
+        <tr><td>begin</td><td>began</td><td>begun</td><td>начинать</td><td><button class="pron-btn" onclick="playVerb(['begin','began','begun'])">🔊</button></td></tr>
+        <tr><td>behold</td><td>beheld</td><td>beheld</td><td>созерцать</td><td><button class="pron-btn" onclick="playVerb(['behold','beheld','beheld'])">🔊</button></td></tr>
+        <tr><td>bend</td><td>bent</td><td>bent</td><td>гнуть</td><td><button class="pron-btn" onclick="playVerb(['bend','bent','bent'])">🔊</button></td></tr>
+        <tr><td>bereave</td><td>bereft</td><td>bereft</td><td>лишать</td><td><button class="pron-btn" onclick="playVerb(['bereave','bereft','bereft'])">🔊</button></td></tr>
+        <tr><td>beseech</td><td>besought</td><td>besought</td><td>умолять</td><td><button class="pron-btn" onclick="playVerb(['beseech','besought','besought'])">🔊</button></td></tr>
+        <tr><td>beset</td><td>beset</td><td>beset</td><td>осаждать</td><td><button class="pron-btn" onclick="playVerb(['beset','beset','beset'])">🔊</button></td></tr>
+        <tr><td>bespeak</td><td>bespoke</td><td>bespoken</td><td>заказывать заранее</td><td><button class="pron-btn" onclick="playVerb(['bespeak','bespoke','bespoken'])">🔊</button></td></tr>
+        <tr><td>bestride</td><td>bestrode</td><td>bestridden</td><td>сидеть верхом</td><td><button class="pron-btn" onclick="playVerb(['bestride','bestrode','bestridden'])">🔊</button></td></tr>
+        <tr><td>bet</td><td>bet</td><td>bet</td><td>держать пари</td><td><button class="pron-btn" onclick="playVerb(['bet','bet','bet'])">🔊</button></td></tr>
+        <tr><td>bid</td><td>bid / bade</td><td>bid / bidden</td><td>предлагать цену / велеть</td><td><button class="pron-btn" onclick="playVerb(['bid','bade','bidden'])">🔊</button></td></tr>
+        <tr><td>bind</td><td>bound</td><td>bound</td><td>связывать</td><td><button class="pron-btn" onclick="playVerb(['bind','bound','bound'])">🔊</button></td></tr>
+        <tr><td>bite</td><td>bit</td><td>bitten</td><td>кусать</td><td><button class="pron-btn" onclick="playVerb(['bite','bit','bitten'])">🔊</button></td></tr>
+        <tr><td>bleed</td><td>bled</td><td>bled</td><td>кровоточить</td><td><button class="pron-btn" onclick="playVerb(['bleed','bled','bled'])">🔊</button></td></tr>
+        <tr><td>blow</td><td>blew</td><td>blown</td><td>дуть</td><td><button class="pron-btn" onclick="playVerb(['blow','blew','blown'])">🔊</button></td></tr>
+        <tr><td>break</td><td>broke</td><td>broken</td><td>ломать</td><td><button class="pron-btn" onclick="playVerb(['break','broke','broken'])">🔊</button></td></tr>
+        <tr><td>breed</td><td>bred</td><td>bred</td><td>разводить</td><td><button class="pron-btn" onclick="playVerb(['breed','bred','bred'])">🔊</button></td></tr>
+        <tr><td>bring</td><td>brought</td><td>brought</td><td>приносить</td><td><button class="pron-btn" onclick="playVerb(['bring','brought','brought'])">🔊</button></td></tr>
+        <tr><td>broadcast</td><td>broadcast</td><td>broadcast</td><td>транслировать</td><td><button class="pron-btn" onclick="playVerb(['broadcast','broadcast','broadcast'])">🔊</button></td></tr>
+        <tr><td>build</td><td>built</td><td>built</td><td>строить</td><td><button class="pron-btn" onclick="playVerb(['build','built','built'])">🔊</button></td></tr>
+        <tr><td>burn</td><td>burnt / burned</td><td>burnt / burned</td><td>гореть, жечь</td><td><button class="pron-btn" onclick="playVerb(['burn','burnt','burned'])">🔊</button></td></tr>
+        <tr><td>burst</td><td>burst</td><td>burst</td><td>взрываться</td><td><button class="pron-btn" onclick="playVerb(['burst','burst','burst'])">🔊</button></td></tr>
+        <tr><td>buy</td><td>bought</td><td>bought</td><td>покупать</td><td><button class="pron-btn" onclick="playVerb(['buy','bought','bought'])">🔊</button></td></tr>
+        <tr><td>cast</td><td>cast</td><td>cast</td><td>бросать, лить (металл)</td><td><button class="pron-btn" onclick="playVerb(['cast','cast','cast'])">🔊</button></td></tr>
+        <tr><td>catch</td><td>caught</td><td>caught</td><td>ловить</td><td><button class="pron-btn" onclick="playVerb(['catch','caught','caught'])">🔊</button></td></tr>
+        <tr><td>choose</td><td>chose</td><td>chosen</td><td>выбирать</td><td><button class="pron-btn" onclick="playVerb(['choose','chose','chosen'])">🔊</button></td></tr>
+        <tr><td>cling</td><td>clung</td><td>clung</td><td>цепляться</td><td><button class="pron-btn" onclick="playVerb(['cling','clung','clung'])">🔊</button></td></tr>
+        <tr><td>come</td><td>came</td><td>come</td><td>приходить</td><td><button class="pron-btn" onclick="playVerb(['come','came','come'])">🔊</button></td></tr>
+        <tr><td>cost</td><td>cost</td><td>cost</td><td>стоить</td><td><button class="pron-btn" onclick="playVerb(['cost','cost','cost'])">🔊</button></td></tr>
+        <tr><td>creep</td><td>crept</td><td>crept</td><td>ползти</td><td><button class="pron-btn" onclick="playVerb(['creep','crept','crept'])">🔊</button></td></tr>
+        <tr><td>cut</td><td>cut</td><td>cut</td><td>резать</td><td><button class="pron-btn" onclick="playVerb(['cut','cut','cut'])">🔊</button></td></tr>
+        <tr><td>deal</td><td>dealt</td><td>dealt</td><td>иметь дело</td><td><button class="pron-btn" onclick="playVerb(['deal','dealt','dealt'])">🔊</button></td></tr>
+        <tr><td>dig</td><td>dug</td><td>dug</td><td>копать</td><td><button class="pron-btn" onclick="playVerb(['dig','dug','dug'])">🔊</button></td></tr>
+        <tr><td>do</td><td>did</td><td>done</td><td>делать</td><td><button class="pron-btn" onclick="playVerb(['do','did','done'])">🔊</button></td></tr>
+        <tr><td>draw</td><td>drew</td><td>drawn</td><td>рисовать, тянуть</td><td><button class="pron-btn" onclick="playVerb(['draw','drew','drawn'])">🔊</button></td></tr>
+        <tr><td>dream</td><td>dreamt / dreamed</td><td>dreamt / dreamed</td><td>мечтать, видеть сон</td><td><button class="pron-btn" onclick="playVerb(['dream','dreamed','dreamt'])">🔊</button></td></tr>
+        <tr><td>drink</td><td>drank</td><td>drunk</td><td>пить</td><td><button class="pron-btn" onclick="playVerb(['drink','drank','drunk'])">🔊</button></td></tr>
+        <tr><td>drive</td><td>drove</td><td>driven</td><td>водить (машину)</td><td><button class="pron-btn" onclick="playVerb(['drive','drove','driven'])">🔊</button></td></tr>
+        <tr><td>dwell</td><td>dwelt / dwelled</td><td>dwelt / dwelled</td><td>обитать</td><td><button class="pron-btn" onclick="playVerb(['dwell','dwelled','dwelt'])">🔊</button></td></tr>
+        <tr><td>eat</td><td>ate</td><td>eaten</td><td>есть</td><td><button class="pron-btn" onclick="playVerb(['eat','ate','eaten'])">🔊</button></td></tr>
+        <tr><td>fall</td><td>fell</td><td>fallen</td><td>падать</td><td><button class="pron-btn" onclick="playVerb(['fall','fell','fallen'])">🔊</button></td></tr>
+        <tr><td>feed</td><td>fed</td><td>fed</td><td>кормить</td><td><button class="pron-btn" onclick="playVerb(['feed','fed','fed'])">🔊</button></td></tr>
+        <tr><td>feel</td><td>felt</td><td>felt</td><td>чувствовать</td><td><button class="pron-btn" onclick="playVerb(['feel','felt','felt'])">🔊</button></td></tr>
+        <tr><td>fight</td><td>fought</td><td>fought</td><td>драться</td><td><button class="pron-btn" onclick="playVerb(['fight','fought','fought'])">🔊</button></td></tr>
+        <tr><td>find</td><td>found</td><td>found</td><td>находить</td><td><button class="pron-btn" onclick="playVerb(['find','found','found'])">🔊</button></td></tr>
+        <tr><td>flee</td><td>fled</td><td>fled</td><td>убегать</td><td><button class="pron-btn" onclick="playVerb(['flee','fled','fled'])">🔊</button></td></tr>
+        <tr><td>fling</td><td>flung</td><td>flung</td><td>швырять</td><td><button class="pron-btn" onclick="playVerb(['fling','flung','flung'])">🔊</button></td></tr>
+        <tr><td>fly</td><td>flew</td><td>flown</td><td>летать</td><td><button class="pron-btn" onclick="playVerb(['fly','flew','flown'])">🔊</button></td></tr>
+        <tr><td>forbid</td><td>forbade</td><td>forbidden</td><td>запрещать</td><td><button class="pron-btn" onclick="playVerb(['forbid','forbade','forbidden'])">🔊</button></td></tr>
+        <tr><td>forecast</td><td>forecast</td><td>forecast</td><td>прогнозировать</td><td><button class="pron-btn" onclick="playVerb(['forecast','forecast','forecast'])">🔊</button></td></tr>
+        <tr><td>forget</td><td>forgot</td><td>forgotten</td><td>забывать</td><td><button class="pron-btn" onclick="playVerb(['forget','forgot','forgotten'])">🔊</button></td></tr>
+        <tr><td>forgive</td><td>forgave</td><td>forgiven</td><td>прощать</td><td><button class="pron-btn" onclick="playVerb(['forgive','forgave','forgiven'])">🔊</button></td></tr>
+        <tr><td>forsake</td><td>forsook</td><td>forsaken</td><td>покидать</td><td><button class="pron-btn" onclick="playVerb(['forsake','forsook','forsaken'])">🔊</button></td></tr>
+        <tr><td>foresee</td><td>foresaw</td><td>foreseen</td><td>предвидеть</td><td><button class="pron-btn" onclick="playVerb(['foresee','foresaw','foreseen'])">🔊</button></td></tr>
+        <tr><td>foretell</td><td>foretold</td><td>foretold</td><td>предсказывать</td><td><button class="pron-btn" onclick="playVerb(['foretell','foretold','foretold'])">🔊</button></td></tr>
+        <tr><td>freeze</td><td>froze</td><td>frozen</td><td>замерзать</td><td><button class="pron-btn" onclick="playVerb(['freeze','froze','frozen'])">🔊</button></td></tr>
+        <tr><td>get</td><td>got</td><td>got</td><td>получать</td><td><button class="pron-btn" onclick="playVerb(['get','got','got'])">🔊</button></td></tr>
+        <tr><td>give</td><td>gave</td><td>given</td><td>давать</td><td><button class="pron-btn" onclick="playVerb(['give','gave','given'])">🔊</button></td></tr>
+        <tr><td>go</td><td>went</td><td>gone</td><td>идти</td><td><button class="pron-btn" onclick="playVerb(['go','went','gone'])">🔊</button></td></tr>
+        <tr><td>grind</td><td>ground</td><td>ground</td><td>молоть</td><td><button class="pron-btn" onclick="playVerb(['grind','ground','ground'])">🔊</button></td></tr>
+        <tr><td>grow</td><td>grew</td><td>grown</td><td>расти</td><td><button class="pron-btn" onclick="playVerb(['grow','grew','grown'])">🔊</button></td></tr>
+        <tr><td>hang</td><td>hung / hanged</td><td>hung / hanged</td><td>вешать (hanged — казнить)</td><td><button class="pron-btn" onclick="playVerb(['hang','hanged','hung'])">🔊</button></td></tr>
+        <tr><td>have</td><td>had</td><td>had</td><td>иметь</td><td><button class="pron-btn" onclick="playVerb(['have','had','had'])">🔊</button></td></tr>
+        <tr><td>hear</td><td>heard</td><td>heard</td><td>слышать</td><td><button class="pron-btn" onclick="playVerb(['hear','heard','heard'])">🔊</button></td></tr>
+        <tr><td>hide</td><td>hid</td><td>hidden</td><td>прятать</td><td><button class="pron-btn" onclick="playVerb(['hide','hid','hidden'])">🔊</button></td></tr>
+        <tr><td>hit</td><td>hit</td><td>hit</td><td>ударять</td><td><button class="pron-btn" onclick="playVerb(['hit','hit','hit'])">🔊</button></td></tr>
+        <tr><td>hold</td><td>held</td><td>held</td><td>держать</td><td><button class="pron-btn" onclick="playVerb(['hold','held','held'])">🔊</button></td></tr>
+        <tr><td>hurt</td><td>hurt</td><td>hurt</td><td>причинять боль</td><td><button class="pron-btn" onclick="playVerb(['hurt','hurt','hurt'])">🔊</button></td></tr>
+        <tr><td>keep</td><td>kept</td><td>kept</td><td>хранить, держать</td><td><button class="pron-btn" onclick="playVerb(['keep','kept','kept'])">🔊</button></td></tr>
+        <tr><td>kneel</td><td>knelt</td><td>knelt</td><td>становиться на колени</td><td><button class="pron-btn" onclick="playVerb(['kneel','knelt','knelt'])">🔊</button></td></tr>
+        <tr><td>know</td><td>knew</td><td>known</td><td>знать</td><td><button class="pron-btn" onclick="playVerb(['know','knew','known'])">🔊</button></td></tr>
+        <tr><td>lay</td><td>laid</td><td>laid</td><td>класть</td><td><button class="pron-btn" onclick="playVerb(['lay','laid','laid'])">🔊</button></td></tr>
+        <tr><td>lead</td><td>led</td><td>led</td><td>вести</td><td><button class="pron-btn" onclick="playVerb(['lead','led','led'])">🔊</button></td></tr>
+        <tr><td>lean</td><td>leant / leaned</td><td>leant / leaned</td><td>наклоняться</td><td><button class="pron-btn" onclick="playVerb(['lean','leaned','leant'])">🔊</button></td></tr>
+        <tr><td>leap</td><td>leapt / leaped</td><td>leapt / leaped</td><td>прыгать</td><td><button class="pron-btn" onclick="playVerb(['leap','leaped','leapt'])">🔊</button></td></tr>
+        <tr><td>learn</td><td>learnt / learned</td><td>learnt / learned</td><td>учиться</td><td><button class="pron-btn" onclick="playVerb(['learn','learned','learnt'])">🔊</button></td></tr>
+        <tr><td>leave</td><td>left</td><td>left</td><td>покидать</td><td><button class="pron-btn" onclick="playVerb(['leave','left','left'])">🔊</button></td></tr>
+        <tr><td>lend</td><td>lent</td><td>lent</td><td>одалживать</td><td><button class="pron-btn" onclick="playVerb(['lend','lent','lent'])">🔊</button></td></tr>
+        <tr><td>let</td><td>let</td><td>let</td><td>позволять</td><td><button class="pron-btn" onclick="playVerb(['let','let','let'])">🔊</button></td></tr>
+        <tr><td>lie</td><td>lay</td><td>lain</td><td>лежать</td><td><button class="pron-btn" onclick="playVerb(['lie','lay','lain'])">🔊</button></td></tr>
+        <tr><td>lose</td><td>lost</td><td>lost</td><td>терять</td><td><button class="pron-btn" onclick="playVerb(['lose','lost','lost'])">🔊</button></td></tr>
+        <tr><td>make</td><td>made</td><td>made</td><td>делать</td><td><button class="pron-btn" onclick="playVerb(['make','made','made'])">🔊</button></td></tr>
+        <tr><td>mean</td><td>meant</td><td>meant</td><td>значить</td><td><button class="pron-btn" onclick="playVerb(['mean','meant','meant'])">🔊</button></td></tr>
+        <tr><td>meet</td><td>met</td><td>met</td><td>встречать</td><td><button class="pron-btn" onclick="playVerb(['meet','met','met'])">🔊</button></td></tr>
+        <tr><td>mistake</td><td>mistook</td><td>mistaken</td><td>ошибаться</td><td><button class="pron-btn" onclick="playVerb(['mistake','mistook','mistaken'])">🔊</button></td></tr>
+        <tr><td>overhear</td><td>overheard</td><td>overheard</td><td>подслушивать</td><td><button class="pron-btn" onclick="playVerb(['overhear','overheard','overheard'])">🔊</button></td></tr>
+        <tr><td>oversleep</td><td>overslept</td><td>overslept</td><td>проспать</td><td><button class="pron-btn" onclick="playVerb(['oversleep','overslept','overslept'])">🔊</button></td></tr>
+        <tr><td>pay</td><td>paid</td><td>paid</td><td>платить</td><td><button class="pron-btn" onclick="playVerb(['pay','paid','paid'])">🔊</button></td></tr>
+        <tr><td>put</td><td>put</td><td>put</td><td>класть</td><td><button class="pron-btn" onclick="playVerb(['put','put','put'])">🔊</button></td></tr>
+        <tr><td>read</td><td>read</td><td>read</td><td>читать</td><td><button class="pron-btn" onclick="playVerb(['read','read','read'])">🔊</button></td></tr>
+        <tr><td>rend</td><td>rent</td><td>rent</td><td>разрывать</td><td><button class="pron-btn" onclick="playVerb(['rend','rent','rent'])">🔊</button></td></tr>
+        <tr><td>rid</td><td>rid</td><td>rid</td><td>избавлять</td><td><button class="pron-btn" onclick="playVerb(['rid','rid','rid'])">🔊</button></td></tr>
+        <tr><td>ride</td><td>rode</td><td>ridden</td><td>ездить верхом</td><td><button class="pron-btn" onclick="playVerb(['ride','rode','ridden'])">🔊</button></td></tr>
+        <tr><td>ring</td><td>rang</td><td>rung</td><td>звонить</td><td><button class="pron-btn" onclick="playVerb(['ring','rang','rung'])">🔊</button></td></tr>
+        <tr><td>rise</td><td>rose</td><td>risen</td><td>подниматься</td><td><button class="pron-btn" onclick="playVerb(['rise','rose','risen'])">🔊</button></td></tr>
+        <tr><td>run</td><td>ran</td><td>run</td><td>бегать</td><td><button class="pron-btn" onclick="playVerb(['run','ran','run'])">🔊</button></td></tr>
+        <tr><td>say</td><td>said</td><td>said</td><td>говорить</td><td><button class="pron-btn" onclick="playVerb(['say','said','said'])">🔊</button></td></tr>
+        <tr><td>see</td><td>saw</td><td>seen</td><td>видеть</td><td><button class="pron-btn" onclick="playVerb(['see','saw','seen'])">🔊</button></td></tr>
+        <tr><td>seek</td><td>sought</td><td>sought</td><td>искать</td><td><button class="pron-btn" onclick="playVerb(['seek','sought','sought'])">🔊</button></td></tr>
+        <tr><td>sell</td><td>sold</td><td>sold</td><td>продавать</td><td><button class="pron-btn" onclick="playVerb(['sell','sold','sold'])">🔊</button></td></tr>
+        <tr><td>send</td><td>sent</td><td>sent</td><td>отправлять</td><td><button class="pron-btn" onclick="playVerb(['send','sent','sent'])">🔊</button></td></tr>
+        <tr><td>set</td><td>set</td><td>set</td><td>устанавливать</td><td><button class="pron-btn" onclick="playVerb(['set','set','set'])">🔊</button></td></tr>
+        <tr><td>shake</td><td>shook</td><td>shaken</td><td>трясти</td><td><button class="pron-btn" onclick="playVerb(['shake','shook','shaken'])">🔊</button></td></tr>
+        <tr><td>shed</td><td>shed</td><td>shed</td><td>проливать</td><td><button class="pron-btn" onclick="playVerb(['shed','shed','shed'])">🔊</button></td></tr>
+        <tr><td>shine</td><td>shone</td><td>shone</td><td>сиять</td><td><button class="pron-btn" onclick="playVerb(['shine','shone','shone'])">🔊</button></td></tr>
+        <tr><td>shoot</td><td>shot</td><td>shot</td><td>стрелять</td><td><button class="pron-btn" onclick="playVerb(['shoot','shot','shot'])">🔊</button></td></tr>
+        <tr><td>show</td><td>showed</td><td>shown / showed</td><td>показывать</td><td><button class="pron-btn" onclick="playVerb(['show','showed','shown'])">🔊</button></td></tr>
+        <tr><td>shrink</td><td>shrank</td><td>shrunk</td><td>сжиматься</td><td><button class="pron-btn" onclick="playVerb(['shrink','shrank','shrunk'])">🔊</button></td></tr>
+        <tr><td>shut</td><td>shut</td><td>shut</td><td>закрывать</td><td><button class="pron-btn" onclick="playVerb(['shut','shut','shut'])">🔊</button></td></tr>
+        <tr><td>sing</td><td>sang</td><td>sung</td><td>петь</td><td><button class="pron-btn" onclick="playVerb(['sing','sang','sung'])">🔊</button></td></tr>
+        <tr><td>sink</td><td>sank</td><td>sunk</td><td>тонуть</td><td><button class="pron-btn" onclick="playVerb(['sink','sank','sunk'])">🔊</button></td></tr>
+        <tr><td>sit</td><td>sat</td><td>sat</td><td>сидеть</td><td><button class="pron-btn" onclick="playVerb(['sit','sat','sat'])">🔊</button></td></tr>
+        <tr><td>slay</td><td>slew</td><td>slain</td><td>убивать (архаичн.)</td><td><button class="pron-btn" onclick="playVerb(['slay','slew','slain'])">🔊</button></td></tr>
+        <tr><td>sleep</td><td>slept</td><td>slept</td><td>спать</td><td><button class="pron-btn" onclick="playVerb(['sleep','slept','slept'])">🔊</button></td></tr>
+        <tr><td>slide</td><td>slid</td><td>slid</td><td>скользить</td><td><button class="pron-btn" onclick="playVerb(['slide','slid','slid'])">🔊</button></td></tr>
+        <tr><td>sling</td><td>slung</td><td>slung</td><td>швырять</td><td><button class="pron-btn" onclick="playVerb(['sling','slung','slung'])">🔊</button></td></tr>
+        <tr><td>slink</td><td>slunk</td><td>slunk</td><td>красться</td><td><button class="pron-btn" onclick="playVerb(['slink','slunk','slunk'])">🔊</button></td></tr>
+        <tr><td>slit</td><td>slit</td><td>slit</td><td>резать (вдоль)</td><td><button class="pron-btn" onclick="playVerb(['slit','slit','slit'])">🔊</button></td></tr>
+        <tr><td>smell</td><td>smelt / smelled</td><td>smelt / smelled</td><td>пахнуть</td><td><button class="pron-btn" onclick="playVerb(['smell','smelled','smelt'])">🔊</button></td></tr>
+        <tr><td>smite</td><td>smote</td><td>smitten</td><td>поражать</td><td><button class="pron-btn" onclick="playVerb(['smite','smote','smitten'])">🔊</button></td></tr>
+        <tr><td>speak</td><td>spoke</td><td>spoken</td><td>говорить</td><td><button class="pron-btn" onclick="playVerb(['speak','spoke','spoken'])">🔊</button></td></tr>
+        <tr><td>speed</td><td>sped</td><td>sped</td><td>мчаться</td><td><button class="pron-btn" onclick="playVerb(['speed','sped','sped'])">🔊</button></td></tr>
+        <tr><td>spend</td><td>spent</td><td>spent</td><td>тратить</td><td><button class="pron-btn" onclick="playVerb(['spend','spent','spent'])">🔊</button></td></tr>
+        <tr><td>spin</td><td>spun</td><td>spun</td><td>крутить(ся)</td><td><button class="pron-btn" onclick="playVerb(['spin','spun','spun'])">🔊</button></td></tr>
+        <tr><td>spit</td><td>spat</td><td>spat</td><td>плевать</td><td><button class="pron-btn" onclick="playVerb(['spit','spat','spat'])">🔊</button></td></tr>
+        <tr><td>split</td><td>split</td><td>split</td><td>разделять</td><td><button class="pron-btn" onclick="playVerb(['split','split','split'])">🔊</button></td></tr>
+        <tr><td>spoil</td><td>spoilt / spoiled</td><td>spoilt / spoiled</td><td>портить</td><td><button class="pron-btn" onclick="playVerb(['spoil','spoiled','spoilt'])">🔊</button></td></tr>
+        <tr><td>spread</td><td>spread</td><td>spread</td><td>распространять</td><td><button class="pron-btn" onclick="playVerb(['spread','spread','spread'])">🔊</button></td></tr>
+        <tr><td>spring</td><td>sprang</td><td>sprung</td><td>прыгать, вскочить</td><td><button class="pron-btn" onclick="playVerb(['spring','sprang','sprung'])">🔊</button></td></tr>
+        <tr><td>stand</td><td>stood</td><td>stood</td><td>стоять</td><td><button class="pron-btn" onclick="playVerb(['stand','stood','stood'])">🔊</button></td></tr>
+        <tr><td>steal</td><td>stole</td><td>stolen</td><td>красть</td><td><button class="pron-btn" onclick="playVerb(['steal','stole','stolen'])">🔊</button></td></tr>
+        <tr><td>stick</td><td>stuck</td><td>stuck</td><td>втыкать, приклеивать</td><td><button class="pron-btn" onclick="playVerb(['stick','stuck','stuck'])">🔊</button></td></tr>
+        <tr><td>sting</td><td>stung</td><td>stung</td><td>жалить</td><td><button class="pron-btn" onclick="playVerb(['sting','stung','stung'])">🔊</button></td></tr>
+        <tr><td>stink</td><td>stank</td><td>stunk</td><td>вонять</td><td><button class="pron-btn" onclick="playVerb(['stink','stank','stunk'])">🔊</button></td></tr>
+        <tr><td>stride</td><td>strode</td><td>stridden</td><td>шагать широко</td><td><button class="pron-btn" onclick="playVerb(['stride','strode','stridden'])">🔊</button></td></tr>
+        <tr><td>strike</td><td>struck</td><td>struck</td><td>ударять</td><td><button class="pron-btn" onclick="playVerb(['strike','struck','struck'])">🔊</button></td></tr>
+        <tr><td>string</td><td>strung</td><td>strung</td><td>нанизывать</td><td><button class="pron-btn" onclick="playVerb(['string','strung','strung'])">🔊</button></td></tr>
+        <tr><td>strive</td><td>strove</td><td>striven</td><td>стремиться</td><td><button class="pron-btn" onclick="playVerb(['strive','strove','striven'])">🔊</button></td></tr>
+        <tr><td>swear</td><td>swore</td><td>sworn</td><td>клясться, ругаться</td><td><button class="pron-btn" onclick="playVerb(['swear','swore','sworn'])">🔊</button></td></tr>
+        <tr><td>sweep</td><td>swept</td><td>swept</td><td>подметать</td><td><button class="pron-btn" onclick="playVerb(['sweep','swept','swept'])">🔊</button></td></tr>
+        <tr><td>swim</td><td>swam</td><td>swum</td><td>плавать</td><td><button class="pron-btn" onclick="playVerb(['swim','swam','swum'])">🔊</button></td></tr>
+        <tr><td>swing</td><td>swung</td><td>swung</td><td>качаться</td><td><button class="pron-btn" onclick="playVerb(['swing','swung','swung'])">🔊</button></td></tr>
+        <tr><td>take</td><td>took</td><td>taken</td><td>брать</td><td><button class="pron-btn" onclick="playVerb(['take','took','taken'])">🔊</button></td></tr>
+        <tr><td>teach</td><td>taught</td><td>taught</td><td>учить (кого-то)</td><td><button class="pron-btn" onclick="playVerb(['teach','taught','taught'])">🔊</button></td></tr>
+        <tr><td>tear</td><td>tore</td><td>torn</td><td>рвать</td><td><button class="pron-btn" onclick="playVerb(['tear','tore','torn'])">🔊</button></td></tr>
+        <tr><td>tell</td><td>told</td><td>told</td><td>рассказывать</td><td><button class="pron-btn" onclick="playVerb(['tell','told','told'])">🔊</button></td></tr>
+        <tr><td>think</td><td>thought</td><td>thought</td><td>думать</td><td><button class="pron-btn" onclick="playVerb(['think','thought','thought'])">🔊</button></td></tr>
+        <tr><td>throw</td><td>threw</td><td>thrown</td><td>бросать</td><td><button class="pron-btn" onclick="playVerb(['throw','threw','thrown'])">🔊</button></td></tr>
+        <tr><td>thrust</td><td>thrust</td><td>thrust</td><td>толкать</td><td><button class="pron-btn" onclick="playVerb(['thrust','thrust','thrust'])">🔊</button></td></tr>
+        <tr><td>tread</td><td>trod</td><td>trodden</td><td>ступать</td><td><button class="pron-btn" onclick="playVerb(['tread','trod','trodden'])">🔊</button></td></tr>
+        <tr><td>understand</td><td>understood</td><td>understood</td><td>понимать</td><td><button class="pron-btn" onclick="playVerb(['understand','understood','understood'])">🔊</button></td></tr>
+        <tr><td>undertake</td><td>undertook</td><td>undertaken</td><td>предпринимать</td><td><button class="pron-btn" onclick="playVerb(['undertake','undertook','undertaken'])">🔊</button></td></tr>
+        <tr><td>undo</td><td>undid</td><td>undone</td><td>отменять</td><td><button class="pron-btn" onclick="playVerb(['undo','undid','undone'])">🔊</button></td></tr>
+        <tr><td>upset</td><td>upset</td><td>upset</td><td>расстраивать</td><td><button class="pron-btn" onclick="playVerb(['upset','upset','upset'])">🔊</button></td></tr>
+        <tr><td>wake</td><td>woke</td><td>woken</td><td>просыпаться</td><td><button class="pron-btn" onclick="playVerb(['wake','woke','woken'])">🔊</button></td></tr>
+        <tr><td>wear</td><td>wore</td><td>worn</td><td>носить (одежду)</td><td><button class="pron-btn" onclick="playVerb(['wear','wore','worn'])">🔊</button></td></tr>
+        <tr><td>weave</td><td>wove</td><td>woven</td><td>ткать</td><td><button class="pron-btn" onclick="playVerb(['weave','wove','woven'])">🔊</button></td></tr>
+        <tr><td>weep</td><td>wept</td><td>wept</td><td>плакать</td><td><button class="pron-btn" onclick="playVerb(['weep','wept','wept'])">🔊</button></td></tr>
+        <tr><td>win</td><td>won</td><td>won</td><td>выигрывать</td><td><button class="pron-btn" onclick="playVerb(['win','won','won'])">🔊</button></td></tr>
+        <tr><td>wind</td><td>wound</td><td>wound</td><td>извиваться, заводить (часы)</td><td><button class="pron-btn" onclick="playVerb(['wind','wound','wound'])">🔊</button></td></tr>
+        <tr><td>withdraw</td><td>withdrew</td><td>withdrawn</td><td>забирать назад</td><td><button class="pron-btn" onclick="playVerb(['withdraw','withdrew','withdrawn'])">🔊</button></td></tr>
+        <tr><td>withstand</td><td>withstood</td><td>withstood</td><td>противостоять</td><td><button class="pron-btn" onclick="playVerb(['withstand','withstood','withstood'])">🔊</button></td></tr>
+        <tr><td>wring</td><td>wrung</td><td>wrung</td><td>выжимать</td><td><button class="pron-btn" onclick="playVerb(['wring','wrung','wrung'])">🔊</button></td></tr>
+        <tr><td>write</td><td>wrote</td><td>written</td><td>писать</td><td><button class="pron-btn" onclick="playVerb(['write','wrote','written'])">🔊</button></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+<footer>
+  <p>📚 Данный сайт — ваш помощник: экзамены, расписание, домашка — всё в одном месте.</p>
+</footer>
+
+<!-- jsPDF + autoTable -->
+<script>
+// Финальная версия — ноябрь 2025
+// Работает на всех телефонах и ПК, использует Google UK English Male
+let audioUnlocked = false;
+
+function unlockAudio() {
+  if (audioUnlocked) return;
+  const silent = new Audio('data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQAAAAA=');
+  silent.play().catch(() => {});
+  audioUnlocked = true;
+}
+
+function waitForVoices() {
+  return new Promise(resolve => {
+    if (speechSynthesis.getVoices().length > 0) return resolve();
+    const handler = () => {
+      speechSynthesis.removeEventListener('voiceschanged', handler);
+      resolve();
+    };
+    speechSynthesis.addEventListener('voiceschanged', handler);
+    speechSynthesis.getVoices();
+    setTimeout(() => resolve(), 1500);
+  });
+}
+
+async function playVerb(forms) {
+  unlockAudio();
+  await waitForVoices();
+
+  // Очищаем очередь
+  speechSynthesis.cancel();
+
+  const voices = speechSynthesis.getVoices();
+
+  // ПРИНУДИТЕЛЬНО выбираем Google UK English Male (он у тебя №9)
+  const ukVoice = voices.find(v => v.name === "Google UK English Male") ||
+                  voices.find(v => v.lang === "en-GB") ||
+                  voices.find(v => v.name.includes("UK")) ||
+                  voices[0];
+
+  forms.forEach((word, i) => {
+    setTimeout(() => {
+      const utter = new SpeechSynthesisUtterance(word.trim());
+
+      utter.voice = ukVoice;           // ← вот эта строка всё решает
+      utter.lang = "en-GB";
+      utter.rate = 0.8;                // чуть медленнее — чётче произношение
+      utter.pitch = 1;
+      utter.volume = 1;
+
+      speechSynthesis.speak(utter);
+    }, i * 950);
+  });
+}
+
+window.playVerb = playVerb;
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.28/jspdf.plugin.autotable.min.js"></script>
+
+<script>
+  // Переключатель темной темы
+  const themeToggle = document.getElementById('themeToggle');
+  const themeIcon = document.getElementById('themeIcon');
+  const body = document.body;
+
+  // Загрузка сохранённой темы
+  const savedTheme = localStorage.getItem('theme') || 'light';
+  body.setAttribute('data-theme', savedTheme);
+  updateThemeUI(savedTheme);
+
+  themeToggle.addEventListener('click', () => {
+    const currentTheme = body.getAttribute('data-theme');
+    const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+    body.setAttribute('data-theme', newTheme);
+    localStorage.setItem('theme', newTheme);
+    updateThemeUI(newTheme);
+  });
+
+  function updateThemeUI(theme) {
+    if (theme === 'dark') {
+      themeIcon.textContent = '☀️';
+      themeToggle.textContent = 'Светлая тема';
+    } else {
+      themeIcon.textContent = '🌙';
+      themeToggle.textContent = 'Темная тема';
+    }
+  }
+
+  // Загрузка шрифта с поддержкой кириллицы
+  const { jsPDF } = window.jspdf;
+  let pdfFontLoaded = false;
+
+  async function loadFont() {
+    if (pdfFontLoaded) return;
+    try {
+      const font = await fetch('https://cdn.jsdelivr.net/npm/dejavu-sans@1.0.0/fonts/DejaVuSans.ttf').then(res => res.arrayBuffer());
+      const base64 = btoa(String.fromCharCode(...new Uint8Array(font)));
+      jsPDF.API.addFileToVFS('DejaVuSans.ttf', base64);
+      jsPDF.API.addFont('DejaVuSans.ttf', 'DejaVu', 'normal');
+      pdfFontLoaded = true;
+    } catch (err) {
+      console.warn('Не удалось загрузить шрифт DejaVuSans, используется стандартный.');
+    }
+  }
+
+  document.getElementById("downloadPdf").addEventListener("click", async () => {
+    const btn = document.getElementById("downloadPdf");
+    const loading = document.getElementById("loadingIcon");
+    btn.disabled = true;
+    loading.style.display = 'inline-block';
+
+    try {
+      await loadFont();
+      const doc = new jsPDF({ orientation: "landscape" });
+      doc.setFont('DejaVu', 'normal');
+
+      doc.setFontSize(16);
+      doc.text("English Exam Results - Elementary Group", doc.internal.pageSize.getWidth() / 2, 15, { align: "center" });
+
+      doc.autoTable({
+        html: '#resultsTable',
+        startY: 25,
+        styles: { font: 'DejaVu', fontSize: 9, halign: 'center', lineColor: [0,0,0], lineWidth: 0.2 },
+        headStyles: { fillColor: [59, 130, 246], textColor: 255, fontStyle: 'bold' },
+        bodyStyles: { lineColor: [0,0,0], lineWidth: 0.2 },
+        margin: { left: 10, right: 10 }
+      });
+
+      doc.save("Elementary_Exam_Results.pdf");
+    } catch (err) {
+      alert("Ошибка при создании PDF. Попробуйте позже.");
+      console.error(err);
+    } finally {
+      btn.disabled = false;
+      loading.style.display = 'none';
+    }
+  });
+
+  // Модальное окно
+  let currentIndex = 0;
+  let imageUrls = [];
+
+  function openModal(subject) {
+    const modal = document.getElementById('homeworkModal');
+    const title = document.getElementById('modalTitle');
+    const content = document.getElementById('modalContent');
+    const image = document.getElementById('modalImage');
+    const downloadBtn = document.getElementById('downloadBtn');
+    const navButtons = document.getElementById('navButtons');
+    const imageCounter = document.getElementById('imageCounter');
+
+    title.textContent = subject + " Homework";
+    image.alt = `${subject} Homework Image ${currentIndex + 1}`;
+
+    if (subject === 'Speaking') {
+      content.textContent = "Learn only meaning.";
+      imageUrls = [
+        "https://i.ibb.co/kg6Sg3fr/1000024860.jpg",
+        "https://i.ibb.co/q3ndCCy9/1000024861.jpg"
+      ];
+    } else if (subject === 'Grammar') {
+      content.textContent = "📚 Compleate all exercices from worksheet and unit 12.";
+      imageUrls = [
+        "https://i.ibb.co/DNXZf3c/1000024782.jpg",
+        "https://i.ibb.co/gMNkkXjK/1000024783.jpg"// Замените на реальное изображение грамматики
+      ];
+    }
+
+    currentIndex = 0;
+    updateImage();
+
+    navButtons.innerHTML = '';
+    if (imageUrls.length > 1) {
+      const prevBtn = document.createElement("button");
+      const nextBtn = document.createElement("button");
+      prevBtn.textContent = "← Назад";
+      nextBtn.textContent = "Вперед →";
+      prevBtn.className = nextBtn.className = "btn";
+      prevBtn.onclick = prevImage;
+      nextBtn.onclick = nextImage;
+      prevBtn.setAttribute('aria-label', 'Предыдущее изображение');
+      nextBtn.setAttribute('aria-label', 'Следующее изображение');
+      navButtons.appendChild(prevBtn);
+      navButtons.appendChild(nextBtn);
+    }
+
+    function updateImage() {
+      image.src = imageUrls[currentIndex];
+      downloadBtn.href = image.src;
+      downloadBtn.download = `${subject}_photo_${currentIndex + 1}.jpg`;
+      imageCounter.textContent = `Изображение ${currentIndex + 1} из ${imageUrls.length}`;
+      image.alt = `${subject} Homework Image ${currentIndex + 1}`;
+    }
+
+    function prevImage() {
+      currentIndex = (currentIndex - 1 + imageUrls.length) % imageUrls.length;
+      updateImage();
+    }
+
+    function nextImage() {
+      currentIndex = (currentIndex + 1) % imageUrls.length;
+      updateImage();
+    }
+
+    modal.style.display = "flex";
+    document.body.style.overflow = 'hidden';
+    image.focus();
+  }
+
+  function closeModal() {
+    const modal = document.getElementById('homeworkModal');
+    modal.style.display = "none";
+    document.body.style.overflow = 'auto';
+  }
+
+  // Полноэкранный просмотр изображения
+  function openFullscreenImage() {
+    const fullscreenModal = document.getElementById('fullscreenModal');
+    const fullscreenImage = document.getElementById('fullscreenImage');
+    const currentImageSrc = document.getElementById('modalImage').src;
+    fullscreenImage.src = currentImageSrc;
+    fullscreenImage.alt = document.getElementById('modalImage').alt;
+    fullscreenModal.style.display = "flex";
+    document.body.style.overflow = 'hidden';
+    fullscreenImage.focus();
+  }
+
+  function closeFullscreen() {
+    const fullscreenModal = document.getElementById('fullscreenModal');
+    fullscreenModal.style.display = "none";
+    document.body.style.overflow = 'auto';
+  }
+
+  // Закрытие по клику вне модалки
+  window.onclick = function(event) {
+    const homeworkModal = document.getElementById('homeworkModal');
+    const fullscreenModal = document.getElementById('fullscreenModal');
+    if (event.target === homeworkModal) closeModal();
+    if (event.target === fullscreenModal) closeFullscreen();
+  };
+
+  // Закрытие по Esc
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      closeModal();
+      closeFullscreen();
+    }
+  });
+
+  // Дополнительная обработка для полноэкранного модала (фокус на close)
+  document.getElementById('fullscreenModal').addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeFullscreen();
+  });
+</script>
+
+</body>
+</html>
